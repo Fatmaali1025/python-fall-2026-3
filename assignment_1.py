@@ -22,3 +22,13 @@ if age >= 18:
     print("You are an adult.")
 else:
     print("You are a minor.")
+    
+    # A list of favorite foods
+foods = []
+for i in range(3):
+    food = input(f"Favorite food #{i + 1}: ")
+    foods.append(food)
+
+print("Your favorite foods are:")
+for food in foods:
+    print(f"- {food}")
